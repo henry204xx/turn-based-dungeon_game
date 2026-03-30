@@ -1,0 +1,6 @@
+Weapon EXC Excalibur 100 1
+Weapon DKS Dark_Knight_Sword 200 2
+Armor DRA Dragon_Helmet 300 3
+Armor DRB Dragon_Body 400 4
+Armor DRC Dragon_Leg 500 5
+Pendant PHP Phoenix_Pendant 600 6

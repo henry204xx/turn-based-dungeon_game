@@ -1,0 +1,7 @@
+WEAPON <itemID> <itemName> level exp
+HEAD <itemID> <itemName> level exp
+BODY <itemID> <itemName> level exp
+LEG <itemID> <itemName> level exp
+PENDANT <itemID> <itemName> level exp
+
+if not wearing itemName = "-"

@@ -1,0 +1,25 @@
+Single Rage 0 -999 - health%;0.5-mana%;0.5-attack%;0.5-power%;0.5 intelligence%;0.5-agility%;0.5-defense%;0.5-totalattack;0.5 The_unit_is_consumed_by_fury,greatly_increasing_its_stats_for_the_rest_of_battle.
+Turn Acid 0 3 - health;-100 Corrosive_acid_eats_away_HP_for_3_turns.
+Single Brittle 0 1 - - The_target’s_body_becomes_fragile,increasing_next_damage_taken.
+Single Stun 0 1 - stun The_unit_is_incapacitated_and_skips_its_next_turn.
+Single Soul_Siphon_Life_Steal 0 1 - - Demon_Lord_has_taken_your_soul
+Single Curse 0 5 - attack%;-0.5-defense%;-0.5 This_curse_will_decrease_attack_and_defense_for_several_turns
+Turn Necrotic 0 4 - mana;-50 This_aura_will_reduce_your_mana_for_several_turns
+Single Critical_Strike 0 3 - - Attack_will_deal_more_damage.
+Turn Bleed 0 3 attack%;0.05 health;-150 The_target_suffers_continuous_damage_as_blood_flows_from_open_wounds.
+Turn Burn 0 3 defense%;0.05 health%;0.0625-defense%;-10 Engulfed_in_flames,the_target_takes_fire_damage_over_time.
+Turn Poison 0 3 - health%;0.0625 A_virulent_toxin_saps_the_target’s_strength,_dealing_damage_over_time.
+Single Damage_Reduction 0 3 - defense%;0.1 Hardened_defenses_lessen_all_incoming_damage.
+Single Reflect 0 3 - - Part_of_the_received_damage_is_bounced_back_at_the_attacker.
+Single Immunity 0 2 - - Negates_all_incoming_effect.
+Single Mana_Regeneration 0 3 - mana;50 Magical_energies_slowly_replenish_the_unit's_mana_each_turn.
+Single Health_Regeneration 0 3 - health;50 The_unit’s_HP_recovers_gradually_over_time.
+Single Attack_Boost 0 3 - attack;50 Increases_attack_temporarily.
+Turn Cleanse 0 1 - cure Remove_all_active_effects
+Single Disable 0 3 - - Prevent_use_of_skills
+Single Item_Attack_Boost 0 -999 - attack%;0.15 Grants_attack_boost_from_item
+Single Item_Defense_Boost 0 -999 - defense%;0.15 Grants_defense_boost_from_item
+Turn Item_Mana_Regeneration 0 -999 - mana;50 Grants_mana_regeneration_boost_from_item
+Turn Item_Health_Regeneration 0 -999 - health;50 Grants_health_regeneration_boost_from_item
+Single Item_Agility_Boost 0 -999 - agility%;0.5 Grants_agility_boost_from_item
+Single Setsuna_Cheer 0 5 - strength%;1 "SETSUNA_SCARLET_STORM,"_she_said,_increasing_your_strength

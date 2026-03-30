@@ -1,0 +1,4 @@
+category, itemID, itemName, rarity, [{attr;mod}, {effect}] or amount
+
+category: Potion, EnhanceExp
+attr: health, health%, mana, mana%, none

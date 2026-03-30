@@ -1,0 +1,4 @@
+Weapon EXC Excalibur S 100;0;10;0;10 Critical_Strike 100
+Weapon DKS Dark_Knight_Sword A 80;20;0;0;0 Life_Steal 40
+Armor DRA Dragon_Helmet A 0;0;0;100;0 Damage_Reduction;Reflect Head 
+Pendant PHP Phoenix_Pendant B 0;20;20;0;0 Health_Regeneration 0;100;20

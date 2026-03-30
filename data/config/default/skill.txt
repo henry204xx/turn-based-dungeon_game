@@ -1,0 +1,4 @@
+Heal 1 Basic_Mob_Heal 10 0 0 S 0 0 intelligence%;1 health;0 - 0 Skill_yang_dimiliki_semua_mob_untuk_heal_berdasarkan_intelligence_dari_mob
+Mod 2 Slime_Acidic_Corrosion 15 0 0 E0 0 0 - - Acidic_Poison Skill_untuk_memberikan_damage_acid_ke_enemy_terdekat_selama_3_turn
+Mod 3 Skeleton_Bone_Shard 20 0 0 E0 0 0 - - Bone_Shard Skill_yang_menurunkan_defense_sebanyak_20%_selama_3_turn.
+Damage 4 Orc_Brutal_Strike 30 0 0 E0 0 0 strength%;1.5-attack%;1.5 - Orc_Stun 10 Skill_dengan_strike_brutal_menargetkan_enemy_dengan_damage_tinggi_dan_stun_efek_untuk_1_turn

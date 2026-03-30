@@ -1,0 +1,4 @@
+mobID, name, health, healthRegen, mana, manaRegen, attack, {stats}, baseExperience, isBoss, {skill;probability}
+
+stats: strength, intelligence, agility, armor, speed
+skill;probability: mapping of skillID and probability of mob using it, ex: regen;0.05-

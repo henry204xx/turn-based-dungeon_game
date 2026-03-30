@@ -1,0 +1,5 @@
+Single Rage 0 -999 power%;1.5 - intelligence%;1 agility%;1.5 defense%;1.5 speed%;1.5 Meningkatkan_semua_stat_sebesar_1.5x_ketika_health_di_bawah_20%._Buff_ini_akan_ada_hingga_akhir_battle
+Single Critical_Strike 0 2 power%;1.5 power%;2.0 Memberikan_buff_yang_meningkatkan_damage_berikutnya._Damage_meningkat_1.5x_bagi_pengguna_dan_2x_bagi_target_untuk_serangan_berikutnya.
+Turn Damage_Reduction 0 3 - defense%;1.5 Mengurangi_damage_yang_diterima_dengan_meningkatkan_defense_sebesar_1.5x_selama_3_turn.
+Turn Mana_Regeneration 0 3 - mana%;1.1 Memulihkan_10%_mana_setiap_turn_selama_3_turn.
+Turn Health_Regeneration 0 3 - health%;1.08 Memulihkan_8%_health_setiap_turn_selama_3_turn.

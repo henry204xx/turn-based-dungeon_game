@@ -1,0 +1,15 @@
+Potion SHP Small_Health_Potion E health%;0.1 -
+Potion MHP Medium_Health_Potion D health%;0.25 -
+Potion LHP Large_Health_Potion C health%;0.5 -
+Potion SMP Small_Mana_Potion E mana%;0.1 -
+Potion MMP Medium_Mana_Potion D mana%;0.25 -
+Potion LMP Large_Mana_Potion C mana%;0.5 -
+Potion FLP Full_Potion B health%;1 -
+EnhanceExp EVF Event_Fragment E 100
+EnhanceExp EVS Event_Shard D 500
+EnhanceExp EVC Event_Crystal C 1000
+Potion STP Strength_Potion A Item_Attack_Boost
+Potion HRP Health_Regeneration_Potion A Health_Regeneration
+Potion RGP Mana_Regeneration_Potion B Mana_Regeneration
+Potion YSB Yuki_Setsuna's_Special_Brew S Setsuna_Cheer
+Potion POY Potion_of_Youth S - Cleanse;Health_Regeneration;Mana_Regeneration

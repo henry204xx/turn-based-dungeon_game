@@ -1,0 +1,7 @@
+Weapon DKS Dark_Knight_Sword 10 5000
+Weapon DKS Dark_Knight_Sword 10 5000
+Armor LHB Leather_Chestplate 1 0
+Armor LGH Legion's_Helmet 100 50
+Armor LGH Legion's_Helmet 100 50
+Pendant PHP Phoenix_Pendant 30 1231
+Pendant PHP Phoenix_Pendant 30 1231

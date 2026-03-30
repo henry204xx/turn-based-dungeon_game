@@ -1,0 +1,4 @@
+Potion SHP Small_Health_Potion 10
+Potion SMP Small_Mana_Potion 10
+EnhanceExp EVF Event_Fragment 10
+Potion MHP Medium_Health_Potion 6

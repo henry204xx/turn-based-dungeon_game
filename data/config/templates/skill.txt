@@ -1,0 +1,11 @@
+type, skillID, skillName, manaCost, masteryCost, delay, targetType, {skillAdv}, {skillPrereq}, {casterMods}, {targetMods}, {effects}, typeSpecificMod, description
+
+type: Damage, Heal, Turn, Mod
+
+targetType: S = self, A = ally, E = enemy, 0 = single, 1 = multi
+skillAdv: skillID's ex: "1;4;5;6"
+skillPrereq: skillID's ex: "3;5;8;9"
+mods: mapping of attributes and their weight (0-1)
+effect: effectname and probability of applying ex: powerBoost;0.2-healingProwess;0.1
+
+typeSpecificMod: attack=attack, heal=heal, turn=amount

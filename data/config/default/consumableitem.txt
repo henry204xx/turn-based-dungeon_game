@@ -1,0 +1,6 @@
+Potion MNP Mana_Regeneration_Potion C - Mana_Regeneration
+Potion VPB Vitality_Potion_B B health%;0.5 -
+Potion VPS Vitality_Potion_S S health%;1 -
+EnhanceExp SEB Event_Fragment C 100
+EnhanceExp MEB Event_Shard B 500
+EnhanceExp LEB Event_Crystal A 1000

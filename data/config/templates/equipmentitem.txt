@@ -1,0 +1,3 @@
+category, itemID, itemName, rarity, {itemStats}, {itemEffects}, {categorySpecificAttribute}
+
+Category: Weapon, Armor, Pendant

@@ -1,0 +1,5 @@
+MNP Slime SEB 0.2
+EXC Dark_Knight LEB 0.25
+GBN Goblin SEB 0.3
+SKN Skeleton MEB 0.2
+EXC Dark_Knight DKS 0.05

@@ -1,0 +1,11 @@
+type, name, delay, duration, {attr;mod}, {attr;mod}, description
+
+type: Single, Turn
+
+first {attr;mod} is effector mod
+second {attr;mod} is target mod
+
+attr: health, health%, mana, mana%, attack, attack%
+      power, power%, intelligence, intelligence%, agility, agility%, defense, defense%
+      totalattack (attack sebuah unit setelah semua)
+      stun, cure

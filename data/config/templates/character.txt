@@ -1,0 +1,14 @@
+type, 
+name, 
+health, 
+healthRegen,
+mana, 
+manaRegen,
+attackDamage, 
+{strength, intelligence, agility, defense, speed}, 
+level, 
+exp, 
+mastery, 
+gold, 
+{typeSpecificAttribute}
+{ownedSkills} // zero means no skills

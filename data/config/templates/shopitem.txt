@@ -1,0 +1,3 @@
+category, itemID, itemName, price, stock
+
+category: Weapon, Head, Body, Leg, Pendant, Consumable

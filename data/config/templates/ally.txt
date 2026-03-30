@@ -1,0 +1,3 @@
+name, health, healthRegen, mana, manaRegen, attack, {stats}, {skills}
+
+stats: strength, intelligence, agility, armor, speed

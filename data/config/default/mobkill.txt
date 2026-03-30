@@ -1,0 +1,5 @@
+Slime 0
+Goblin 0
+Skeleton 0
+Orc 0
+Dark_Knight 0
